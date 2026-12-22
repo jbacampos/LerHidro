@@ -1,0 +1,41 @@
+# --- Ambientes virtuais Python ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Cache e arquivos compilados do Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# --- Saídas geradas pelo YOLO / Ultralytics ---
+runs/
+*.cache
+wandb/
+
+# --- Imagens e resultados temporários de teste ---
+resultado_teste.jpg
+resultado_*.jpg
+recorte_window.jpg
+
+# --- Pesos de modelos (comente a linha abaixo se quiser versionar o best.pt) ---
+*.pt
+*.onnx
+*.tflite
+
+# --- Variáveis de ambiente e segredos ---
+.env
+.env.*
+
+# --- Configurações locais do VS Code ---
+# (Ignora settings locais que possam conter caminhos específicos da máquina, como o do D:\Venvs)
+.vscode/settings.json
+
+# --- Lixo do Windows / OneDrive ---
+Thumbs.db
+desktop.ini
+*.tmp
+*.zip
