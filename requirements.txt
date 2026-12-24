@@ -1,0 +1,18 @@
+# Dependências do LerHidro (Fase 0) — versões usadas e testadas no
+# ambiente de desenvolvimento (Windows, Python 3.15.3).
+# Pins exatos garantem reprodutibilidade, inclusive do comportamento do modelo.
+
+# Motor de inferência YOLOv8 (carrega e roda o modelo best.pt).
+ultralytics==8.4.254
+# Dependência transitiva direta do ultralytics (torch utilizado na inferência).
+torch==2.16.0
+# Leitura/escrita de imagens e pré-processamento (CLAHE, recorte da janela).
+opencv-python==5.1.0.95
+# Abertura robusta de imagens em caminhos Unicode e normalização EXIF.
+# NOTA (Linux): pyzbar exige a lib de sistema libzbar0 (apt install libzbar0);
+# no Windows o wheel já embute libzbar-64.dll.
+pillow==13.0.0
+# Decodificação do código de barras do selo do hidrômetro.
+pyzbar==0.1.9
+# Arrays numéricos usados por OpenCV/Ultralytics (fixado por reprodutibilidade).
+numpy==2.5.5

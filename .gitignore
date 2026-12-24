@@ -20,6 +20,7 @@ wandb/
 resultado_teste.jpg
 resultado_*.jpg
 recorte_window.jpg
+saida/
 
 # --- Pesos de modelos (comente a linha abaixo se quiser versionar o best.pt) ---
 *.pt
